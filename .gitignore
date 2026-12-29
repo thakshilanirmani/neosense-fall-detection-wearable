@@ -1,0 +1,32 @@
+# Build artifacts & IDE
+.vscode/
+.idea/
+.pio/
+build/
+*.o
+*.elf
+*.bin
+*.hex
+
+# LTspice / Simulation temporary files
+*.raw
+*.log
+*.op.raw
+*.fft
+*.net
+
+# PCB / CAD backup & temp files
+History/
+__Previews/
+*.SchDocPreview
+*.PcbDocPreview
+~$*
+*.bak
+*.tmp
+
+# Python & OS
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
